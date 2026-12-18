@@ -1,0 +1,16 @@
+# Compiled binaries & shared libraries
+/verify
+*.dylib
+*.so
+*.dll
+*.o
+
+# Intermediate solver checkpoints & JSON dumps
+abrupt_allowed.json
+pttt_ne_exact.json
+pttt_ne_solution.json
+
+# Python & macOS artifacts
+__pycache__/
+*.pyc
+.DS_Store
